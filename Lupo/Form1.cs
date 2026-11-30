@@ -348,15 +348,17 @@ namespace Lupo
                     Utility.MessaggioInfo("Nessun file presente nella lista.");
                     return;
                 }
-
-                string percorsoFileDaAprire = Path.Combine(percorsoCartella, lsbListaFile.SelectedItem.ToString());
-                if (!File.Exists(percorsoFileDaAprire))
+                if (lsbListaFile.SelectedItem != null)
                 {
-                    return;
-                }
-                string argument = "/select, \"" + percorsoFileDaAprire + "\"";
+                    string percorsoFileDaAprire = Path.Combine(percorsoCartella, lsbListaFile.SelectedItem?.ToString() ?? "");
+                    if (!File.Exists(percorsoFileDaAprire))
+                    {
+                        return;
+                    }
+                    string argument = "/select, \"" + percorsoFileDaAprire + "\"";
 
-                Process.Start("explorer.exe", argument);
+                    Process.Start("explorer.exe", argument);
+                }
             }
             catch (Exception ex)
             {
