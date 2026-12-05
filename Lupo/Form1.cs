@@ -244,7 +244,6 @@ namespace Lupo
                             skiaImage.Encode(SKEncodedImageFormat.Png, 100).SaveTo(ms);
                         }
                         ms.Position = 0; // Reset stream position
-
                         //Visualizzo l'immagine nel PictureBox
                         pcbAnteprima.Image = System.Drawing.Image.FromStream(ms);
                     }
