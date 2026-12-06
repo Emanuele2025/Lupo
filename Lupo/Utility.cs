@@ -12,14 +12,14 @@ namespace Lupo
     {
 
         public static string Errore = "Si è verificato il seguente errore: ";
-
+        private const string TitoloMessaggio = "Lupo";
         /// <summary>
         /// Messaggio informativo
         /// </summary>
         /// <param name="testo"></param>
         public static void MessaggioInfo(string testo)
         {
-            MessageBox.Show(testo, "Lupo", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show(testo, TitoloMessaggio, MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
         /// <summary>
         /// MEssaggio di errore
@@ -27,7 +27,7 @@ namespace Lupo
         /// <param name="test"></param>
         public static void MessaggioErrore(string testo)
         {
-            MessageBox.Show(testo, "Lupo", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            MessageBox.Show(testo, TitoloMessaggio, MessageBoxButtons.OK, MessageBoxIcon.Error);
         }
         /// <summary>
         /// Visualizza un messaggio per cancellare il record
@@ -35,7 +35,7 @@ namespace Lupo
         /// <returns>Restituisce SI se è stata scelta la volontà di cancellare record</returns>
         public static bool CancellaRecord()
         {
-            return MessageBox.Show("Si è certi di voler eliminare il record selezionato?", "Lupo", MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button2) == DialogResult.Yes;
+            return MessageBox.Show("Si è certi di voler eliminare il record selezionato?", TitoloMessaggio, MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button2) == DialogResult.Yes;
         }
         /// <summary>
         /// Messaggio di scelta si e no generico
@@ -44,7 +44,7 @@ namespace Lupo
         /// <returns></returns>
         public static bool MessaggioSiNo(string testo)
         {
-            return MessageBox.Show(testo, "Lupo", MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button2) == DialogResult.Yes;
+            return MessageBox.Show(testo, TitoloMessaggio, MessageBoxButtons.YesNo, MessageBoxIcon.Question, MessageBoxDefaultButton.Button2) == DialogResult.Yes;
         }
 
 
