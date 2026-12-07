@@ -13,6 +13,8 @@ namespace Lupo
 
         public static string Errore = "Si è verificato il seguente errore: ";
         private const string TitoloMessaggio = "Lupo";
+
+        public const string MessaggioErroreGenerico = "Si è verificato il seguente errore: ";
         /// <summary>
         /// Messaggio informativo
         /// </summary>
