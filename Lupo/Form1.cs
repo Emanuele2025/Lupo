@@ -67,7 +67,7 @@ namespace Lupo
             }
             catch (DirectoryNotFoundException ex)
             {
-                Utility.MessaggioErrore(ex.Message);
+                Utility.MessaggioErrore(Utility.Errore + ex.Message);
             }
             catch (Exception ex)
             {
